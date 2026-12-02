@@ -1,7 +1,7 @@
 ---
+title: "The story behind India's stubble burning crisis"
 date: 2026-12-02T10:22:53+05:30
 draft: true
-title: "The story behind India's stubble burning crisis"
 categories: ["Geography", "Political Science"]
 ---
 

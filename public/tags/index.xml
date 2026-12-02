@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Ashutosh Sharma</title>
-		<link>https://ashu3103/github.io/tags/</link>
+		<link>http://localhost:1313/tags/</link>
 		<description>Recent content in Tags on Ashutosh Sharma</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -10,6 +10,22 @@
 		
 		
 		
-			<atom:link href="https://ashu3103/github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<lastBuildDate>Thu, 26 Nov 2026 10:00:00 +0530</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Personal</title>
+				<link>http://localhost:1313/tags/personal/</link>
+				<pubDate>Thu, 26 Nov 2026 10:00:00 +0530</pubDate>
+				<guid>http://localhost:1313/tags/personal/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programming</title>
+				<link>http://localhost:1313/tags/programming/</link>
+				<pubDate>Thu, 26 Nov 2026 10:00:00 +0530</pubDate>
+				<guid>http://localhost:1313/tags/programming/</guid>
+				<description></description>
+			</item>
 	</channel>
 </rss>
