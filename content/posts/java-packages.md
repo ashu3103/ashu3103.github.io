@@ -113,15 +113,14 @@ However, we haven't specified that `src/` is the classpath root.
 Instead, our command has effectively treated the supplied path as a
 class name, which is why things go wrong.
 
-> Try running the following command from inside `src/`. (Spoiler alert:
-> *It works!*)
+Try running the following command from inside `src/`. (Spoiler alert: *It works!*)
 
 ``` bash
 cd src
 java com.example.main.Main
 ```
 
-Java provides a better way to tackle this: the `-cp` (classpath) option.
+But Java provides a better way to tackle this: the `-cp` (classpath) option.
 We can explicitly tell the class loader where to look for our compiled
 classes. In this case, our classpath root is `src/`.
 
