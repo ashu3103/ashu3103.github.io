@@ -1,7 +1,7 @@
 ---
 draft: false
 date: 2026-12-06T17:57:58+05:30
-title: "Unpackaging Java Packages"
+title: "Unpacking Java Packages"
 authors: ["ashu3103"]
 tags: []
 categories: ["Technology", "Java"]
